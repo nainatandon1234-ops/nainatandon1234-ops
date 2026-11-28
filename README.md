@@ -1,4 +1,4 @@
-# 👋 Hey There! I'm Niharika Tondon
+# 👋 Hey There! I'm Niharika Tandon
 
 <p align="center">
   🎓 B.Tech Computer Science Student | 💻 Aspiring Software Engineer | 🚀 Technology Enthusiast
@@ -12,7 +12,7 @@
 
 ## 🌟 Who Am I?
 
-Hello! I'm **Niharika Tondon**, a Computer Science Engineering student at **Invertis University, Bareilly**.
+Hello! I'm **Niharika Tandon**, a Computer Science Engineering student at **Invertis University, Bareilly**.
 
 I'm passionate about exploring the world of technology, understanding how software works, and developing solutions through programming.
 
